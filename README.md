@@ -2,6 +2,8 @@
 
 A narrative quiz-RPG with progression, achievements, cloud saves, and an in-game guide system.
 
+![The Last Answer Cover](./screenshots/cover-page.png)
+
 ## Live Demo
 
 **Deployed project:** https://group-project-8-bit.vercel.app
@@ -67,25 +69,41 @@ I added tests for important systems, including:
 
 I also fixed a timeout typing compatibility issue in the modal close animation hook to improve build and deployment stability.
 
-## Why This Project Is Strong For Portfolio Use
+## Highlights
 
-This project demonstrates work across both product-facing and technical areas:
-- interactive game-style frontend UI
-- player progression and feedback systems
-- local and cloud persistence
-- accessibility and usability improvements
-- test coverage for important logic
-- real deployment and build compatibility work
+- custom game-style frontend UI
+- achievement and progression systems
+- in-game guide and training support
+- local and cloud save integration
+- testing for important gameplay support logic
+- deployment and build compatibility work
 
-## Portfolio Preview
+## Screenshots
 
-The strongest screens to showcase from this project are:
-- Tavern hub UI
-- Achievement panel with unlock progress
-- Guide panel with glossary and search
-- Rookie Training simulator
+### Tavern Hub
+![Tavern Hub UI](./screenshots/tavern-ui.png)
 
-These screens best represent the interface, player support systems, and progression features I contributed.
+The Tavern acts as a narrative hub and interaction screen. My work here focused on layout, menu structure, panel styling, readability, and responsive interface polish.
+
+### Achievement System
+![Achievement Panel](./screenshots/achievements-panel.png)
+
+This screen shows achievement progression, category grouping, icon-based feedback, and the broader player progression system tied to save data.
+
+### Guide System
+![Guide Panel](./screenshots/guide-panel.png)
+
+The Guide panel provides structured gameplay and world explanation with search, glossary support, keyboard-friendly interaction, and accessibility-focused UI details.
+
+### Rookie Training Simulator
+![Rookie Training Simulator](./screenshots/rookie-training.png)
+
+Rookie Training gives players a safe way to practise battle flow, combo building, support tools, timer pressure, and HP recovery before real combat.
+
+### Battle Screen
+![Battle Screen](./screenshots/battle-screen.png)
+
+This question-driven battle screen gives context for the support systems above and shows the combat loop that the Guide and Achievement features were designed to support.
 
 ## Key Features
 
