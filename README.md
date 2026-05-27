@@ -156,3 +156,4 @@ npm run build
 - This repository is intended as a portfolio showcase.
 - The original project was developed as a team project.
 - This version highlights the systems and implementation areas I worked on most directly.
+- Many visual assets in this project were AI-assisted and then selected, adapted, and integrated into the final game experience by the team.
